@@ -1,3 +1,11 @@
-<a href="https://www.instagram.com/round8.official/">
-    인스타그램 보기
-</a>
+<a href="#" onclick="openInstagram()">인스타그램 열기</a>
+
+<script>
+function openInstagram() {
+  window.location.href = "instagram://user?username=round8.official";
+
+  setTimeout(function() {
+    window.location.href = "https://www.instagram.com/round8.official/";
+  }, 1500);
+}
+</script>
